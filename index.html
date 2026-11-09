@@ -1,18 +1,255 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#e6e0cf" />
-    <meta name="description" content="WebCom Media builds websites, social media, property reels, Meta Ads, and practical AI workflows for growing businesses." />
-    <link rel="icon" type="image/png" href="%BASE_URL%favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&family=Sorts+Mill+Goudy&family=Josefin+Sans:wght@600&family=Open+Sans:wght@700&display=swap" rel="stylesheet" />
-    <title>WebCom Media — Digital presence &amp; practical AI</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Webcom Media — Digital Marketing, Clearly Done</title>
+<meta name="description" content="Webcom Media — a minimal digital marketing agency for websites, content, paid ads, AI automation and strategy."/>
+<meta name="theme-color" content="#ffffff"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Webcom Media — Digital Marketing, Clearly Done"/>
+<meta property="og:description" content="Websites, content, paid ads and practical AI automation for growing businesses."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"/>
+<link rel="icon" href="logo-transparent.png" type="image/png">
+</head>
+<body>
+
+<a class="skip-link" href="#top">Skip to content</a>
+<div id="loader"><div class="loader-inner"><img src="logo-transparent.png" alt="Webcom Media logo" class="loader-logo"/><span class="loader-brand">Webcom Media</span><div class="loadbar"><i id="loadFill"></i></div><span class="loader-pct" id="loadPct">0%</span></div></div>
+<div class="scroll-progress" id="progressBar"></div>
+
+<header class="nav" id="nav">
+  <div class="cardnav" id="cardnav">
+    <nav class="cn-panel" aria-label="Main">
+      <div class="cn-bar">
+        <button class="cn-menu" id="cnMenu" aria-expanded="false" aria-controls="cnContent"><span class="cn-burger"><i></i><i></i></span><span class="cn-label"><span class="cn-w open">Menu</span><span class="cn-w close">Close</span></span></button>
+        <a class="cn-logo" href="#top" aria-label="Webcom Media"><img src="logo-transparent.png" alt="Webcom Media logo" class="logo-img"/></a>
+        <a class="cn-cta" href="#discovery">Get started</a>
+      </div>
+      <div class="cn-content" id="cnContent" hidden>
+        <div class="cn-cards">
+          <section class="cn-card"><h3>Services</h3><p>What we do for growing brands.</p><ul><li><a href="#services">Website creation<i>↗</i></a></li><li><a href="#services">Content &amp; Social<i>↗</i></a></li><li><a href="#services">Paid Marketing<i>↗</i></a></li></ul></section>
+          <section class="cn-card"><h3>How we work</h3><p>Our process and automation.</p><ul><li><a href="#process">Process<i>↗</i></a></li><li><a href="#ai">AI Automation<i>↗</i></a></li></ul></section>
+          <section class="cn-card"><h3>Team &amp; Contact</h3><p>Meet us and start a project.</p><ul><li><a href="#team">Meet the team<i>↗</i></a></li><li><a href="#discovery">Discovery call<i>↗</i></a></li><li><a href="mailto:hello@webcommedia.in">Email<i>↗</i></a></li></ul></section>
+        </div>
+        <a class="cn-cta-wide" href="#discovery">Get started</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-brand"><img src="logo-transparent.png" alt=""/><b>Webcom Media</b></div>
+  <nav class="hero-pills" aria-label="Hero"><a class="pill on" href="#services">Services</a><a class="pill" href="#process">Process</a><a class="pill" href="#ai">AI</a><a class="pill" href="#team">Team</a><a class="pill" href="#discovery">Contact</a></nav>
+  <div class="hero-right"><span class="lang on" aria-label="Language: English">EN</span><a href="#discovery" class="get-touch">Get in touch <span>→</span></a></div>
+  <div class="hero-layout">
+    <aside class="hero-aside">
+      <p class="hero-aside-label"><span class="hero-aside-star" aria-hidden="true">✳</span><span>WEBCOM MEDIA / DIGITAL STUDIO</span><b>01</b></p>
+      <p class="hero-copy">Creating effective, remarkable &amp; relevant digital — for brands looking to grow.</p>
+      <p class="hero-copy-detail">Websites, social media &amp; content, Meta Ads, plus AI automation &amp; strategy.</p>
+      <div class="hero-aside-foot"><span>STRATEGY / DIGITAL / AI</span><span aria-hidden="true">↗</span></div>
+    </aside>
+    <h1 class="big-title2 hero-editorial-title" aria-label="Digital presence plus practical AI">
+      <span class="row row1"><span>Digital</span><span>Presence</span></span>
+      <span class="row row2"><em>+</em><span>Practical AI</span></span>
+    </h1>
+  </div>
+  <div class="hero-bottom">
+    <a href="#services" class="hero-explore">Explore our services <span>↗</span></a>
+    <span class="hero-disciplines">STRATEGY · DIGITAL · CONTENT · AI</span>
+    <a href="#ai" class="reel-badge" aria-label="Explore AI automation">
+    <svg viewBox="0 0 100 100"><defs><path id="circ" d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0"/></defs><text><textPath href="#circ">EXPLORE AI • SEE HOW IT WORKS • </textPath></text></svg>
+    <span class="play">▶</span>
+    </a>
+  </div>
+</section>
+
+<!-- TEXT LOOP RIBBON -->
+<div class="tl-wrap" aria-label="Webcom Media">
+  <svg class="tl-svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <defs><path id="tlPath" d="M -320 260 Q -160 163 0 260 T 320 260 T 640 260 T 960 260 T 1280 260 T 1520 260" fill="none"/></defs>
+    <g transform="rotate(-8 600 260)">
+      <path d="M -320 260 Q -160 163 0 260 T 320 260 T 640 260 T 960 260 T 1280 260 T 1520 260" fill="none" stroke="#5227FF" stroke-width="86" stroke-linecap="round"/>
+      <text class="tl-text" dominant-baseline="central" fill="#fff"><textPath id="tlHead" href="#tlPath" startOffset="0">WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦</textPath></text>
+      <text class="tl-text" dominant-baseline="central" fill="#fff"><textPath id="tlTail" href="#tlPath" startOffset="0">WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦ WEBCOM MEDIA ✦</textPath></text>
+    </g>
+  </svg>
+</div>
+
+<!-- SERVICES -->
+<section class="section svc-showcase" id="services">
+  <div class="svc-panel">
+    <header class="svc-panel-head">
+      <div class="svc-head-note"><span>(webcom media)</span><p>One connected team for the work that moves your business forward.</p></div>
+      <h2>WHAT WE<br>DO</h2>
+    </header>
+    <div class="svc-list">
+      <article class="svc open">
+        <button class="svc-head" type="button" aria-expanded="true" aria-controls="service-1"><span class="svc-num">01</span><span class="svc-title">Website creation</span><span class="svc-arrow" aria-hidden="true">↘</span></button>
+        <div class="svc-body" id="service-1"><div class="svc-side-note">Plan · design · build</div><div class="svc-action"><span>From first click to a clear next step.</span><a href="#discovery">Leave a request <b>↗</b></a></div><div class="svc-detail"><p>Fast, thoughtful websites that make your offer easy to understand and guide the right people to act.</p><ul class="svc-tags"><li>Website design</li><li>Webflow / WordPress</li><li>E-commerce</li><li>SEO basics</li></ul></div></div>
+      </article>
+      <article class="svc">
+        <button class="svc-head" type="button" aria-expanded="false" aria-controls="service-2"><span class="svc-num">02</span><span class="svc-title">Content &amp; social media</span><span class="svc-arrow" aria-hidden="true">↘</span></button>
+        <div class="svc-body" id="service-2"><div class="svc-side-note">Plan · create · publish</div><div class="svc-action"><span>Show up with a steady, recognizable voice.</span><a href="#discovery">Leave a request <b>↗</b></a></div><div class="svc-detail"><p>We plan and create useful social content, short videos and copy, then keep publishing and community care consistent.</p><ul class="svc-tags"><li>Content planning</li><li>Reels &amp; shorts</li><li>Copywriting</li><li>Community care</li></ul></div></div>
+      </article>
+      <article class="svc">
+        <button class="svc-head" type="button" aria-expanded="false" aria-controls="service-3"><span class="svc-num">03</span><span class="svc-title">Paid marketing</span><span class="svc-arrow" aria-hidden="true">↘</span></button>
+        <div class="svc-body" id="service-3"><div class="svc-side-note">Test · learn · grow</div><div class="svc-action"><span>Spend with a clear purpose.</span><a href="#discovery">Leave a request <b>↗</b></a></div><div class="svc-detail"><p>Careful campaigns on Meta and Google. We test, learn and put more budget behind what earns its keep.</p><ul class="svc-tags"><li>Meta &amp; Google Ads</li><li>Audience research</li><li>Clear reporting</li><li>Landing pages</li></ul></div></div>
+      </article>
+      <article class="svc">
+        <button class="svc-head" type="button" aria-expanded="false" aria-controls="service-4"><span class="svc-num">04</span><span class="svc-title">AI automation</span><span class="svc-arrow" aria-hidden="true">↘</span></button>
+        <div class="svc-body" id="service-4"><div class="svc-side-note">Connect · respond · save time</div><div class="svc-action"><span>Helpful automation, with a human handoff.</span><a href="#discovery">Leave a request <b>↗</b></a></div><div class="svc-detail"><p>Useful automations handle first replies, booking and follow-ups while keeping a person one tap away.</p><ul class="svc-tags"><li>Chat support</li><li>Lead follow-up</li><li>Booking flows</li><li>CRM sync</li></ul></div></div>
+      </article>
+      <article class="svc">
+        <button class="svc-head" type="button" aria-expanded="false" aria-controls="service-5"><span class="svc-num">05</span><span class="svc-title">Consultation &amp; strategy</span><span class="svc-arrow" aria-hidden="true">↘</span></button>
+        <div class="svc-body" id="service-5"><div class="svc-side-note">Audit · focus · roadmap</div><div class="svc-action"><span>Know what matters next.</span><a href="#discovery">Leave a request <b>↗</b></a></div><div class="svc-detail"><p>A clear-eyed review of your positioning, funnel and priorities, with a practical 90-day plan you can act on.</p><ul class="svc-tags"><li>Funnel audit</li><li>90-day roadmap</li><li>Positioning</li><li>1:1 sessions</li></ul></div></div>
+      </article>
+    </div>
+    <footer class="svc-panel-foot"><span>GOOD WORK, BUILT TOGETHER.</span><a href="#discovery">Start a project <b>↗</b></a></footer>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section pi-sec" id="process">
+  <div class="pi-wrap">
+    <div class="pi-head reveal">
+      <div><p class="pi-kicker">How we work</p><h2>A clear path from idea to impact</h2></div>
+      <p class="pi-intro">Four considered steps keep the work focused, visible and moving forward.</p>
+    </div>
+    <div class="pi-journey">
+      <svg class="pi-route" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path d=""/></svg>
+      <div class="pi-row r1 reveal">
+        <div class="pi-art art-purple"><span class="pi-c c-purple"><b>01</b></span><svg class="pi-illustration" viewBox="0 0 180 100" aria-hidden="true"><circle cx="130" cy="48" r="34" fill="#f1eaff"/><path d="M36 27h66a9 9 0 0 1 9 9v28a9 9 0 0 1-9 9H69l-17 13V73h-16a9 9 0 0 1-9-9V36a9 9 0 0 1 9-9Z" fill="#fff" stroke="#7c3aed" stroke-width="2.5"/><path d="M43 44h37M43 55h25" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/><path d="M123 37v22m-9-11h18" stroke="#b6e923" stroke-width="4" stroke-linecap="round"/><circle cx="147" cy="70" r="5" fill="#7c3aed"/></svg></div>
+        <article class="pi-t"><span class="pi-step-label">01 / DISCOVER</span><h3>Listen</h3><p>We start with your goals, audience and what’s already working, then agree on what success should look like.</p><p class="pi-detail">A shared brief. No assumptions.</p></article>
+      </div>
+      <div class="pi-row r2 reveal">
+        <article class="pi-t"><span class="pi-step-label">02 / PLAN</span><h3>Make a clear plan</h3><p>You get a short, plain-English roadmap showing what we’ll make, in what order, and why.</p><p class="pi-detail">Clear scope, timeline and pricing upfront.</p></article>
+        <div class="pi-art art-black"><span class="pi-c c-black"><b>02</b></span><svg class="pi-illustration" viewBox="0 0 180 100" aria-hidden="true"><rect x="28" y="16" width="104" height="70" rx="10" fill="#fff" stroke="#7c3aed" stroke-width="2.5"/><path d="M28 36h104" stroke="#7c3aed" stroke-width="2.5"/><circle cx="42" cy="26" r="2.5" fill="#7c3aed"/><circle cx="51" cy="26" r="2.5" fill="#b6e923"/><rect x="42" y="47" width="24" height="25" rx="5" fill="#f1eaff"/><path d="M76 50h41M76 59h31M76 68h36" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/><path d="m137 64 8 8 15-18" fill="none" stroke="#b6e923" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="pi-row r3 reveal">
+        <div class="pi-art art-neon"><span class="pi-c c-neon"><b>03</b></span><svg class="pi-illustration" viewBox="0 0 180 100" aria-hidden="true"><rect x="28" y="54" width="25" height="30" rx="5" fill="#f1eaff"/><rect x="62" y="38" width="25" height="46" rx="5" fill="#e8dcff"/><rect x="96" y="22" width="25" height="62" rx="5" fill="#7c3aed"/><path d="M35 43 69 28l35-13" fill="none" stroke="#222" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 5"/><circle cx="138" cy="30" r="19" fill="#d7ff62"/><path d="m130 30 6 6 11-13" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <article class="pi-t"><span class="pi-step-label">03 / BUILD</span><h3>Make it real</h3><p>We build in focused weekly steps and share progress as we go, so feedback can shape the work early.</p><p class="pi-detail">Websites, content, ads or AI — made with care.</p></article>
+      </div>
+      <div class="pi-row r4 reveal">
+        <article class="pi-t"><span class="pi-step-label">04 / IMPROVE</span><h3>Refine and grow</h3><p>We measure what matters, learn from the results and improve the next round of work.</p><p class="pi-detail">Useful reporting. Better decisions.</p></article>
+        <div class="pi-art art-purple"><span class="pi-c c-purple"><b>04</b></span><svg class="pi-illustration" viewBox="0 0 180 100" aria-hidden="true"><path d="M28 78h124M39 78V60m28 18V48m28 30V37m28 41V24" stroke="#d9d2e8" stroke-width="9" stroke-linecap="round"/><path d="m34 51 31-14 28 7 40-28" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M124 16h11v11" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="65" cy="37" r="4" fill="#d0fa49"/><circle cx="93" cy="44" r="4" fill="#d0fa49"/></svg></div>
+      </div>
+    </div>
+    <div class="pi-journey-foot"><span>NO BLACK BOXES. JUST GOOD WORK.</span><span>YOU ALWAYS KNOW WHAT’S NEXT <i>↗</i></span></div>
+  </div>
+</section>
+
+<div class="dark-run">
+<!-- AI -->
+<section class="section ai" id="ai">
+  <div class="ai-grid">
+    <div class="ai-copy">
+      <p class="kicker">AI automation <span class="ai-always-on"><i></i> ALWAYS ON</span></p>
+      <h2>Quiet help,<br/><em>always on.</em></h2>
+      <p class="sec-desc">Answers common questions and guides visitors to a call. A real person is always one tap away.</p>
+    </div>
+    <div class="terminal" id="surface">
+      <div class="term-bar"><div class="term-identity"><span class="term-avatar">W</span><span><b>Webcom Assistant</b><small>Here whenever you need us</small></span></div><em>Online</em></div>
+      <div class="term-body" id="termBody" aria-live="polite" aria-relevant="additions">
+        <div class="msg agent"><p>Hi. Need pricing, a discovery call, or a quick funnel review?</p></div>
+        <div class="ai-shortcuts" id="aiSuggestions" aria-label="Try a prompt"><button type="button" data-prompt="Show me pricing">See pricing</button><button type="button" data-prompt="Book a call">Book a call</button><button type="button" data-prompt="Start a free funnel review">Free review</button></div>
+      </div>
+      <form class="term-input" id="termForm"><input id="termInput" type="text" placeholder="Type a message…" aria-label="Message for the Webcom assistant demo" maxlength="500" autocomplete="off"/><button type="submit">Send</button></form>
+      <div class="term-foot"><span>A real person, whenever you need one.</span><span>AI + TEAM</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section team-showcase" id="team">
+  <div class="team-inner">
+    <header class="team-heading reveal">
+      <div><p class="team-kicker">+ Team</p><h2><span>Small team.</span><br/>Big standards.</h2></div>
+      <p class="team-heading-script">Specialists working closely to transform ideas into meaningful, measurable outcomes.</p>
+    </header>
+    <div class="team-track" role="region" aria-label="Team members. Swipe horizontally to view each profile." tabindex="0">
+      <article class="team-card reveal">
+        <div class="team-art art-ansh" aria-hidden="true"><span class="team-art-orbit"></span><span class="team-art-index">01</span><span class="team-monogram">AM</span><span class="team-art-caption">STRATEGY + AUTOMATION</span></div>
+        <div class="team-card-copy"><span class="team-card-num">01 / FOUNDER</span><h3 class="team-name">Ansh Malviya</h3><span class="team-role">Founder · AI Consultant &amp; Automator</span><p class="team-bio">Leads strategy and AI systems — chat agents, booking flows and automations that save real hours.</p><ul class="team-tags"><li>AI strategy</li><li>Automation</li><li>Consulting</li></ul></div>
+      </article>
+      <article class="team-card reveal">
+        <div class="team-art art-anish" aria-hidden="true"><span class="team-art-orbit"></span><span class="team-art-index">02</span><span class="team-monogram">AN</span><span class="team-art-caption">CONTENT + COMMUNITY</span></div>
+        <div class="team-card-copy"><span class="team-card-num">02 / CREATIVE</span><h3 class="team-name">Anish Minj</h3><span class="team-role">Creator &amp; Social Media Head</span><p class="team-bio">Runs the content engine — reels, planning and community care that keep your feed steady and warm.</p><ul class="team-tags"><li>Content creation</li><li>Social media</li><li>Video</li></ul></div>
+      </article>
+      <article class="team-card reveal">
+        <div class="team-art art-ashwary" aria-hidden="true"><span class="team-art-orbit"></span><span class="team-art-index">03</span><span class="team-monogram">AS</span><span class="team-art-caption">POSITIONING + GROWTH</span></div>
+        <div class="team-card-copy"><span class="team-card-num">03 / STRATEGY</span><h3 class="team-name">Ashwary Singh</h3><span class="team-role">Content Strategist &amp; Advisor</span><p class="team-bio">Shapes what you say and how it grows — positioning, messaging and practical 90-day plans.</p><ul class="team-tags"><li>Strategy</li><li>Messaging</li><li>Advisory</li></ul></div>
+      </article>
+    </div>
+    <div class="team-bottom"><p>Behind every result is a team that cares.</p><a href="#discovery">More about us <span>↗</span></a></div>
+  </div>
+</section>
+
+<!-- DISCOVERY CALL & CONTACT -->
+<section class="section discovery" id="discovery">
+  <div class="discovery-inner">
+    <div class="discovery-intro reveal">
+      <p class="kicker">A good place to start</p>
+      <p class="discovery-overline">WEBCOM / OPEN INVITATION</p>
+      <h2>One good<br><em>conversation.</em></h2>
+      <p class="discovery-copy">Bring the question, the big idea, or the part that isn’t working yet. We’ll listen, share an honest first take, and help you find a clear next move.</p>
+      <div class="discovery-points">
+        <span><i>01</i> Free, no-obligation call</span>
+        <span><i>02</i> Clear advice, no pitch deck</span>
+        <span><i>03</i> Reply within one business day</span>
+      </div>
+      <a class="discovery-main-cta" href="mailto:hello@webcommedia.in?subject=Discovery%20call%20request">Book your discovery call <b>↗</b></a>
+    </div>
+    <aside class="discovery-card reveal" aria-label="20-minute discovery session details">
+      <div class="discovery-ticket-top"><span>WEBCOM&nbsp; / &nbsp;FIRST CONVERSATION</span><b>OPEN</b></div>
+      <div class="discovery-time"><strong>20</strong><div><b>MINUTES</b><span>Free · focused · no pressure</span></div></div>
+      <div class="discovery-ticket-rule"><span>YOUR FIRST STEP</span><span>01 — 01</span></div>
+      <h3>Let’s make the next step clearer.</h3>
+      <p class="discovery-sub">Tell us a little about what you’re working on. We’ll get back to you within one business day.</p>
+      <a class="discovery-email" href="mailto:hello@webcommedia.in">hello@webcommedia.in <span>↗</span></a>
+      <a href="mailto:hello@webcommedia.in?subject=Discovery%20call%20request" class="discovery-book">Start the conversation <b>↗</b></a>
+    </aside>
+  </div>
+</section>
+
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-shell">
+    <img class="footer-bg-image" src="footer-mountain-bg.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
+    <div class="footer-upper">
+      <p class="footer-summary">Webcom is an independent digital studio helping ambitious businesses grow with clarity.</p>
+      <nav class="footer-column" aria-label="Explore">
+        <span class="footer-label">Explore</span>
+        <a href="#services">Services</a><a href="#process">How we work</a><a href="#ai">AI automation</a><a href="#team">Meet the team</a>
+      </nav>
+      <div class="footer-column footer-contact">
+        <span class="footer-label">Say hello</span>
+        <a href="mailto:hello@webcommedia.in">hello@webcommedia.in <b>↗</b></a>
+        <span class="footer-caption">A good place to start any project.</span>
+      </div>
+      <div class="footer-column footer-cta">
+        <a class="footer-cta-link" href="#discovery">Start a project <span>↗</span></a>
+        <span class="footer-caption">20 minutes · no pitch deck</span>
+      </div>
+    </div>
+    <div class="footer-wordmark-wrap" aria-label="Webcom"><span class="footer-wordmark">Webcom</span></div>
+  </div>
+  <div class="footer-base">
+    <span>© <span id="year">2026</span> Webcom. All rights reserved.</span>
+    <div><span>Local time <b id="clock">--:--</b></span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="app.js"></script>
+</body>
 </html>
