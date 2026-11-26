@@ -8,7 +8,8 @@ export const consultingCopy = {
   ctaSecondary: "Explore our services",
   philosophyLine: "Good digital work makes business feel easier.",
   contactEmail: "hello@webcommedia.in",
-  linkedInUrl: "https://www.linkedin.com/company/webcommedia",
+  instagramUrl: "https://www.instagram.com/webcommedia1/",
+  linkedInUrl: "https://www.linkedin.com/company/webcommedia/",
 } as const;
 
 export function mailtoHref(subject = "New Webcommedia project") {
